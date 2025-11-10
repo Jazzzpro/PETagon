@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="PETagod deco.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Baumans&family=Viga&family=WDXL+Lubrifont+TC&display=swap" rel="stylesheet">
+</head>
+<title>Petagon</title>
+<body>
+  
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    const slides = document.querySelectorAll('.carrusel-slide');
+    const nextBtn = document.querySelector('.next');
+    const prevBtn = document.querySelector('.prev');
+    let current = 0;
+
+    function showSlide(index) {
+      slides.forEach((slide, i) => {
+        slide.classList.toggle('active', i === index);
+      });
+    }
+
+    nextBtn.addEventListener('click', () => {
+      current = (current + 1) % slides.length;
+      showSlide(current);
+    });
+
+    prevBtn.addEventListener('click', () => {
+      current = (current - 1 + slides.length) % slides.length;
+      showSlide(current);
+    });
+
+    showSlide(current);
+  });
+  
+  document.addEventListener("DOMContentLoaded", function () {
+    const toggle = document.querySelector('.menu-toggle');
+    const nav = document.querySelector('.nav-box');
+
+    toggle.addEventListener('click', () => {
+      nav.classList.toggle('active');
+    });
+  });
+</script>
+ <!-- ======= JavaScript ✦ ======= -->
+  <!-- ======= CSS ✦ ======= -->
+  <style>
+/* PORTADA */
+
+.intro {
+  text-align: center;
+  background-color: var(--rosa-principal);
+  padding: 60px 30px;
+  margin-top: 30px;
+  width: 100%;
+  border-radius: 30px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease;
+
+}
+  .intro:hover {
+    transform: translateY(-5px);
+  }
+
+  .intro img {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 16px;
+    margin-bottom: 30px;
+  }
+
+  #extrusora{
+    width: 70%;
+  }
+
+  .intro h2 {
+    font-size: 2.8rem;
+    margin-bottom: 15px;
+    font-weight: 800;
+    color: var(--blanco);
+    letter-spacing: 1px;
+  }
+
+  .intro p {
+    font-size: 1.5rem;
+    line-height: 1.6;
+    margin-bottom: 40px;
+    color: var(--blanco);
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+.btn {
+  background-color: var(--blanco);
+  color: var(--rosa-principal);
+  text-decoration: none;
+  padding: 14px 36px;
+  border-radius: 50px;
+  font-weight: 600;
+  font-size: 1rem;
+  box-shadow: 0 4px 12px rgba(255,255,255,0.2);
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  background-color: var(--azul-claro);
+  color: var(--blanco);
+  transform: scale(1.05);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.1);
+}
+/* Fin Portada */
+
+/* Funcionamineto */
+.Funcion {
+  width: 100%;
+  text-align: center;
+  margin-top: 40px;
+  margin-bottom: 40px;
+}
+
+.Funcion h1 {
+  font-size: 2.8rem;
+  margin-bottom: 30px;
+  font-weight: 800;
+  color: var(--rosa-principal);
+  letter-spacing: 1px;
+}
+
+.alinear {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: nowrap;
+}
+
+.Funcion1,
+.Funcion2,
+.Funcion3 {
+  background-color: var(--rosa-principal);
+  color: var(--blanco);
+  width: 350px;
+  min-height: 350px;
+  border-radius: 30px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.Funcion1:hover,
+.Funcion2:hover,
+.Funcion3:hover {
+  transform: scale(1.05);
+}
+
+.funcion-icono {
+  width: 100%;
+  height: 50%;
+  margin-bottom: 15px;
+  object-fit: contain;
+}
+
+/* Fin Funcionamineto */
+
+.btn-youtube {
+  background-color: var(--rosa-principal);
+  color: var(--blanco);
+  text-decoration: none;
+  padding: 14px 36px;
+  border-radius: 50px;
+  font-weight: 600;
+  font-size: 1.1rem;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.1);
+  transition: all 0.3s ease;
+  display: inline-block;
+  margin-top: 30px;
+  margin-right: 10px;
+}
+
+.btn-youtube:hover {
+  background-color: var(--azul-claro);
+  color: var(--blanco);
+  transform: scale(1.05);
+}
+
+.btn-pdf {
+  background-color: var(--rosa-principal);
+  color: var(--blanco);
+  text-decoration: none;
+  padding: 14px 36px;
+  border-radius: 50px;
+  font-weight: 600;
+  font-size: 1.1rem;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.1);
+  transition: all 0.3s ease;
+  display: inline-block;
+  margin-top: 30px;
+  margin-left: 10px;
+}
+
+.btn-pdf:hover {
+  background-color: var(--azul-claro);
+  color: var(--blanco);
+  transform: scale(1.05);
+}
+
+/* Separador */
+.Separador {
+  text-align: center;
+  width: 100%;
+  background-color: #f8afbb;
+}
+
+.Separador h2 {
+  font-size: 4rem;
+  margin: 60px 0;
+  color: #102540;
+}
+
+/* Fin Separador */
+
+/* Galería de carrusel */
+.carrusel {
+  max-width: 800px;
+  margin: 60px auto;
+  position: relative;
+  border-radius: 30px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+.carrusel-container {
+  position: relative;
+  width: 100%;
+  height: 400px;
+}
+
+.carrusel-slide {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  transition: opacity 0.6s ease;
+}
+
+.carrusel-slide.active {
+  opacity: 1;
+}
+
+.carrusel-slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.carrusel-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: var(--rosa-principal);
+  color: var(--blanco);
+  border: none;
+  font-size: 2rem;
+  padding: 10px 20px;
+  cursor: pointer;
+  border-radius: 50%;
+  z-index: 10;
+}
+
+.carrusel-btn.prev {
+  left: 20px;
+}
+
+.carrusel-btn.next {
+  right: 20px;
+}
+
+/* Galería de carrusel */
+/* Datos de reciclaje */
+.infografia-chubut {
+  background-color: var(--rosa-principal);
+  color: var(--blanco);
+  padding: 40px 30px;
+  border-radius: 30px;
+  max-width: 1000px;
+  margin: 60px auto;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.infografia-chubut h2 {
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+  font-weight: 800;
+  font-family: "WDXL Lubrifont TC", sans-serif;
+}
+
+.grid-reciclaje {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+  justify-items: center;
+}
+
+.dato {
+  background-color: rgba(255,255,255,0.1);
+  padding: 20px;
+  border-radius: 20px;
+  width: 100%;
+  max-width: 250px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: transform 0.3s ease;
+}
+
+.dato img {
+  width: 100px;
+  height: 100px;
+  margin-bottom: 15px;
+}
+
+.dato p {
+  font-size: 1.1rem;
+  line-height: 1.5;
+  color: var(--azul-principal);
+}
+/* Fin Datos de reciclaje */
+
+@media screen and (max-width: 768px) {
+  .intro {
+    padding: 40px 20px;
+    border-radius: 0;
+  }
+
+  .intro h2 {
+    font-size: 2rem;
+  }
+
+  .intro p {
+    font-size: 1.2rem;
+  }
+
+  #extrusora {
+    width: 100%;
+    max-width: 300px;
+  }
+
+  .alinear {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .Funcion1,
+  .Funcion2,
+  .Funcion3 {
+    width: 90%;
+    min-height: auto;
+    padding: 20px;
+  }
+
+  .carrusel-container {
+    height: 250px;
+  }
+
+  .carrusel-slide img {
+    object-fit: cover;
+  }
+
+  .infografia-chubut {
+    padding: 30px 20px;
+    margin: 40px auto;
+  }
+
+  .grid-reciclaje {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .dato {
+    max-width: 100%;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+    text-align: center;
+    gap: 30px;
+  }
+
+  .footer-col {
+    padding: 10px 0;
+  }
+
+  .redes-sociales {
+    justify-content: center;
+  }
+
+  .nav-box .nav-links {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .nav-links li {
+    margin: 10px 0;
+  }
+}
+.menu-toggle {
+  display: none;
+  font-size: 2rem;
+  background: none;
+  border: none;
+  color: var(--azul-principal);
+  cursor: pointer;
+  z-index: 1000;
+}
+
+@media screen and (max-width: 768px) {
+  .menu-toggle {
+    display: block;
+    position: absolute;
+    top: 20px;
+    right: 30px;
+  }
+
+  .nav-box {
+    position: absolute;
+    top: 80px;
+    right: 0;
+    background-color: var(--rosa-principal);
+    width: 100%;
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px 0;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+  }
+
+  .nav-box.active {
+    display: flex;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .nav-links li {
+    margin: 0;
+  }
+}
+
+  </style>
+  <!-- ======= inicio del HEADER ✦ ======= -->
+<header class="petagon-header">
+  <div class="header-container">
+    <div class="logo-box">
+      <img src="Isotipo PETagon.png" alt="Logo PETagon" class="logo-img">
+      <img src="logo texto.png" alt="Nombre PETagon" class="logo-nombre">
+    </div>
+
+    <button class="menu-toggle" aria-label="Abrir menú">
+  ☰
+</button>
+
+    <nav class="nav-box">
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Inicio</a></li>
+        <li><a href="equipo.html">Equipo</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li><a href="App.html">App</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+  <!-- ======= FIN del HEADER ✦ ======= -->
+    <!-- ======= portada ✦ ======= -->
+  <section class="intro">
+    <div class="proyecto-contenido">
+      <div class="proyecto-texto">
+         <img id="extrusora" src="extrusora.png" alt="Imagen PETagon">
+         <h2 class="wdxl-lubrifont-tc-regular">PETagon</h2>
+         <p class="wdxl-lubrifont-tc-regular">Una máquina extrusora manual capáz de transformar plástico de botellas en filamento para impresoras 3D.</p>
+  </section>
+    <!-- ======= portada ✦ ======= -->
+    <!-- ======= Funcionamiento ✦ ======= -->
+<section class="Funcionamiento">
+  <div class="Funcion">
+    <h1 class="wdxl-lubrifont-tc-regular">¿Cómo funciona?</h1>
+    <div class="alinear">
+      <div class="Funcion1">
+        <img src="botellacortada.png" alt="Botella" class="funcion-icono">
+        <h2 class="wdxl-lubrifont-tc-regular">SE CORTA LA BOTELLA EN TIRAS</h2>
+      </div>
+
+      <div class="Funcion2">
+        <img src="exxtrusora.png" alt="Extrusora" class="funcion-icono">
+        <h2 class="wdxl-lubrifont-tc-regular">SE DERRITE EN EL BLOQUE CALENTADOR</h2>
+      </div>
+
+      <div class="Funcion3">
+        <img src="filamento.png" alt="Filamento" class="funcion-icono">
+        <h2 class="wdxl-lubrifont-tc-regular">SE IMPRIME EN 3D</h2>
+      </div>
+    </div>
+      <div class="video-link">
+     <!-- ======= VIDIOOO=== -->
+            <a href="https://youtu.be/SsiFe30AvXU"target="_blank" class="btn-youtube">Ver más</a>
+            <a href="https://drive.google.com/drive/u/3/folders/1CEWXpt3syJmhWmEVtjplMrBePXDn36ZV"target="_blank" class="btn-pdf">Manual de Usuario</a>
+         <!-- ======= fin VIDIOOO=== -->
+       </div>
+  </div>
+</section>
+      <!-- ======= Fin Funcionamineto ✦ ======= -->
+      <!-- ======= Separador ✦ ======= -->
+      <div class="Separador">
+        <h2 class="wdxl-lubrifont-tc-regular">"DEL PLÁSTICO A LA CREACIÓN"</h2>
+      </div>
+      <!-- ======= Fin Separador ✦ ======= -->
+      <!-- ======= Carrusel ✦ ======= -->
+
+  <div class="carrusel-container">
+    <div class="carrusel-slide active">
+      <img src="componentes.jpeg" alt="Proceso 1">
+    </div>
+    <div class="carrusel-slide">
+      <img src="foto defensa.jpeg" alt="Proceso 2">
+    </div>
+    <div class="carrusel-slide">
+      <img src="grabadora.jpeg" alt="Proceso 3">
+    </div>
+
+    <button class="carrusel-btn prev">‹</button>
+    <button class="carrusel-btn next">›</button>
+  </div>
+      <!-- ======= Carrusel ✦ ======= -->
+      <!-- ======= Información de Chubut ✦ ======= -->
+<section class="infografia-chubut">
+  <h2>¿Por qué reciclar botellas en Chubut?</h2>
+  <div class="grid-reciclaje">
+    <div class="dato" data-aos="fade-up">
+      <img src="desperdicio.png" alt="Plástico en vertederos">
+      <p><strong>+80%</strong> del plástico en Chubut termina en rellenos sanitarios o basurales a cielo abierto</p>
+    </div>
+    <div class="dato" data-aos="fade-up" data-aos-delay="100">
+      <img src="botellas.png"alt="Consumo de botellas">
+      <p><strong>1.2 millones</strong> de botellas se consumen por mes solo en el Valle Inferior del Río Chubut</p>
+    </div>
+    <div class="dato" data-aos="fade-up" data-aos-delay="200">
+      <img src="filam.png" alt="Filamento 3D">
+      <p><strong>1 botella de 2L</strong> puede convertirse en <strong>15g de filamento</strong> para impresión 3D</p>
+    </div>
+    <div class="dato" data-aos="fade-up" data-aos-delay="300">
+      <img src="degradar.png" alt="Tiempo de degradación">
+      <p><strong>±500 años</strong> tarda en degradarse una botella en el clima patagónico</p>
+    </div>
+  </div>
+</section>
+
+      <!-- ======= Fin Información de Chubut ===== -->
+      <!-- ======= Pie de página ✦ ======= -->
+<footer class="footer-petagon">
+  <div class="footer-bottom">
+    <h2 class="wdxl-lubrifont-tc-regular">Gracias por el interés :3</h2>
+  </div>
+
+  <div class="footer-grid">
+    <div class="footer-col">
+      <div class="titulo-con-icono">
+        <img src="ubicación.png" alt="Ubicación" class="titulo-icono">
+        <h3>Dirección</h3>
+      </div>
+      <p>David Lloyd Jones</p>
+      <p>Trelew, Chubut - ARG</p>
+    </div>
+
+    <div class="footer-col">
+      <div class="titulo-con-icono">
+        <img src="call.png" alt="Teléfono" class="titulo-icono">
+        <h3>Atención al cliente</h3>
+      </div>
+      <p>Email: Pentagon.724.6@gmail.com</p>
+    </div>
+
+    <div class="footer-col">
+      <div class="titulo-con-icono">
+        <img src="pizarrón.png" alt="Libro de quejas" class="titulo-icono">
+        <h3>Libro de quejas</h3>
+      </div>
+      <a href="https://padlet.com/pentagon7246/d-janos-tu-opini-n-o-recomendaci-n-j0sm9pd0820cmkey" target="_blank">Acceder al pizarrón</a>
+    </div>
+
+    <div class="footer-col">
+      <div class="titulo-con-icono">
+        <h3>¡Seguinos!</h3>
+      </div>
+      <div class="redes-sociales">
+        <a href="https://www.instagram.com/petagon.ok?igsh=OWxxcmcyYTMwcmE5" target="_blank">
+          <img src="instagram.png" alt="Instagram" class="social-icon">
+        </a>
+        <a href="https://www.facebook.com/share/17PgcAW1Rc/" target="_blank">
+          <img src="facebook.png" alt="Facebook" class="social-icon">
+        </a>
+        <a href="https://www.tiktok.com/@petagon.ok?_r=1&_t=ZM-91EprwsXFKW" target="_blank">
+          <img src="tik-tok.png" alt="TikTok" class="social-icon">
+        </a>
+      </div>
+    </div>
+  </div>
+</footer>
+</body>

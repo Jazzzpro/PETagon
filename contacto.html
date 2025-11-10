@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto - PETagon</title>
+  <link rel="stylesheet" href="PETagod deco.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baumans&family=Viga&family=WDXL+Lubrifont+TC&display=swap" rel="stylesheet">
+</head>
+
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    const toggle = document.querySelector('.menu-toggle');
+    const nav = document.querySelector('.nav-box');
+
+    toggle.addEventListener('click', () => {
+      nav.classList.toggle('active');
+    });
+  });
+</script>
+
+<style>
+  .contacto {
+  color: var(--azul-principal);
+  text-align: center;
+  padding: 10px 10px;
+  width: 80%;
+  border-radius: 30px;
+  transition: transform 0.3s ease;
+  margin-bottom: 10px;
+  margin-top: 20px;
+}
+.contacto h2{
+  font-size: 2.8rem;
+  margin-bottom: 15px;
+  font-weight: 800;
+  color: var(--azul-principal);
+  letter-spacing: 1px;
+}
+.contacto p{
+  font-size: 0.5cm;
+  opacity: 0.9;  
+  line-height: 1.6
+}
+
+footer {
+  width: 100%;
+  text-align: center;
+  padding: 1.2rem;
+  background-color: var(--blanco);
+  border-radius: 20px;
+  margin-top: 50px;
+  font-size: 0.95rem;
+  color: var(--gris-texto);
+  box-shadow: 0 -3px 12px rgba(0,0,0,0.05);
+}
+a, button, img, .intro {
+  transition: all 0.3s ease;
+}
+
+.contacto-redes {
+  padding: 40px 30px;
+}
+
+.redes-y-mail {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  gap: 40px;
+  padding: 40px 30px;
+}
+
+.redes-sociales {
+  display: flex;
+  gap: 30px;
+}
+
+.icono-circular {
+  background-color: var(--rosa-principal);
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: transform 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  margin-right: 20px;
+}
+
+.icono-circular img {
+  width: 100px;
+  height: 100px;
+}
+
+.icono-circular:hover {
+  transform: scale(1.1);
+}
+
+.comentario-padlet {
+  padding: 30px 30px;
+  background-color: var(--azul-claro);
+  color: var(--blanco);
+  text-align: center;
+}
+
+.titulo-padlet {
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+  font-family: "WDXL Lubrifont TC", sans-serif;
+}
+
+.menu-toggle {
+  display: none;
+  font-size: 2rem;
+  background: none;
+  border: none;
+  color: var(--blanco);
+  cursor: pointer;
+  z-index: 1000;
+}
+
+@media screen and (max-width: 768px) {
+  .menu-toggle {
+    display: block;
+    position: absolute;
+    top: 20px;
+    right: 30px;
+  }
+
+  .nav-box {
+    position: absolute;
+    top: 80px;
+    right: 0;
+    background-color: var(--rosa-principal);
+    width: 100%;
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px 0;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+  }
+
+  .nav-box.active {
+    display: flex;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .nav-links li {
+    margin: 0;
+  }
+}
+
+.comentario-padlet {
+  width: 100vw;
+  margin: 0;
+  padding: 60px 0;
+  background-color: var(--azul-claro);
+  text-align: center;
+}
+
+.titulo-padlet {
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+  font-family: "WDXL Lubrifont TC", sans-serif;
+  color: var(--blanco);
+}
+
+.padlet-embed {
+  width: 100vw !important;
+  max-width: 100%;
+  margin: 0 auto;
+  border: none !important;
+  border-radius: 0 !important;
+}
+  
+</style>
+
+<body>
+
+  <header class="petagon-header">
+  <div class="header-container">
+    <div class="logo-box">
+      <img src="Isotipo PETagon.png" alt="Logo PETagon" class="logo-img">
+      <img src="logo texto.png" alt="Nombre PETagon" class="logo-nombre">
+    </div>
+
+    <button class="menu-toggle" aria-label="Abrir menú">
+  ☰
+</button>
+
+
+     <nav class="nav-box">
+      <ul class="nav-links">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="equipo.html">Equipo</a></li>
+        <li><a href="contacto.html" class="active">Contacto</a></li>
+        <li><a href="App.html">App</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+  <section class="contacto">
+    <h2 class="wdxl-lubrifont-tc-regular">¡Gracias por tu interés!</h2>
+    <p>
+      Si querés saber más sobre PETagon, colaborar con nuestro proyecto o simplemente compartir ideas, podés escribirnos a:
+    </p>
+    </div>
+  </section>
+
+ <section class="contacto-redes">
+  <div class="redes-y-mail">
+    <div class="redes-sociales">
+      <a href="https://instagram.com/petagon" target="_blank" class="icono-circular">
+        <img src="instagram.png" alt="Instagram">
+      </a>
+      <a href="https://facebook.com/petagon" target="_blank" class="icono-circular">
+        <img src="facebook.png" alt="Facebook">
+      </a>
+      <a href="https://tiktok.com/@petagon" target="_blank" class="icono-circular">
+        <img src="tik-tok.png" alt="TikTok">
+      </a>
+      <a href="mailto:petagon.contacto@gmail.com" class="icono-circular">
+        <img src="mensaje.png" alt="Correo">
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="comentario-padlet">
+  <h2 class="titulo-padlet">Dejá tu comentario acá:</h2>
+  <div class="padlet-embed" style="border:1px solid rgba(0,0,0,0.1);border-radius:2px;box-sizing:border-box;overflow:hidden;position:relative;width:100%;background:#F4F4F4">
+    <p style="padding:0;margin:0">
+      <iframe src="https://padlet.com/embed/j0sm9pd0820cmkey" frameborder="0" allow="camera;microphone;geolocation;display-capture;clipboard-write" style="width:100%;height:608px;display:block;padding:0;margin:0"></iframe>
+    </p>
+    <div style="display:flex;align-items:center;justify-content:end;margin:0;height:28px">
+      <a href="https://padlet.com?ref=embed" style="display:block;flex-grow:0;margin:0;border:none;padding:0;text-decoration:none" target="_blank">
+        <div style="display:flex;align-items:center;">
+          <img src="https://padlet.net/embeds/made_with_padlet_2022.png" width="114" height="28" style="padding:0;margin:0;background:0 0;border:none;box-shadow:none" alt="Hecho con Padlet">
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2025 PETagon - Todos los derechos reservados</p>
+  </footer>
+
+</body>
+</html>

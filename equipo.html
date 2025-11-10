@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PETagon</title>
+  <link rel="stylesheet" href="PETagod deco.css">
+</head>
+<body>
+
+  <script>
+  document.addEventListener("DOMContentLoaded", function () {
+    const toggle = document.querySelector('.menu-toggle');
+    const nav = document.querySelector('.nav-box');
+
+    toggle.addEventListener('click', () => {
+      nav.classList.toggle('active');
+    });
+  });
+</script>
+
+
+<style>
+.intro {
+  text-align: center;
+  background-color: var(--rosa-principal);
+  padding: 60px 30px;
+  margin-top: 30px;
+  width: 100%;
+  border-radius: 30px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease;
+
+}
+  .intro:hover {
+    transform: translateY(-5px);
+  }
+
+  .intro img {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 16px;
+    margin-bottom: 30px;
+  }
+
+  #extrusora{
+    width: 70%;
+  }
+
+  .intro h2 {
+    font-size: 2.8rem;
+    margin-bottom: 15px;
+    font-weight: 800;
+    color: var(--blanco);
+    letter-spacing: 1px;
+  }
+
+  .intro p {
+    font-size: 1.5rem;
+    line-height: 1.6;
+    margin-bottom: 40px;
+    color: var(--blanco);
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+.btn {
+  background-color: var(--blanco);
+  color: var(--rosa-principal);
+  text-decoration: none;
+  padding: 14px 36px;
+  border-radius: 50px;
+  font-weight: 600;
+  font-size: 1rem;
+  box-shadow: 0 4px 12px rgba(255,255,255,0.2);
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  background-color: var(--azul-claro);
+  color: var(--blanco);
+  transform: scale(1.05);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.1);
+}
+  .Integrantes {
+  text-align: center;
+  padding: 20px 10px;
+  width: 100%;
+  border-radius: 30px;
+  transition: transform 0.3s ease;
+  margin-bottom: 40px;
+  margin-top: 40px;
+  color: var(--blanco);
+}
+
+ .Integrantes h2 {
+    font-size: 2.8rem;
+    margin-bottom: 15px;
+    font-weight: 800;
+    color: #F06A7A; 
+    letter-spacing: 1px;
+  }
+
+.lista-integrantes {
+  list-style: none;
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  padding: 20px 30px;
+  margin-top: 20px;
+}
+
+.integrante-card {
+  background-color: var(--azul-claro);
+  color: var(--blanco);
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+  text-align: center;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.integrante-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 26px rgba(0,0,0,0.18);
+}
+
+.integrante-card img {
+  width: 110px;
+  height: 110px;
+  border-radius: 20%;
+  object-fit: cover;
+  margin-bottom: 12px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.25);
+}
+.integrante-card h3 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.integrante-card p {
+  font-size: 0.95rem;
+  opacity: 0.9;
+}
+
+.proyecto { 
+  color: var(--gris-texto);
+  text-align: center;
+  padding: 10px 30px;
+  width: 80%;
+  border-radius: 30px;
+  transition: transform 0.3s ease;
+  margin-bottom: 40px;
+  margin-top: 20px;
+}
+.proyecto h2 {
+    font-size: 2.8rem;
+    margin-bottom: 15px;
+    font-weight: 800;
+    color: #F06A7A; 
+    letter-spacing: 1px;
+  }
+.proyecto p {
+  font-size: 0.5cm;
+  opacity: 0.9;  
+  line-height: 1.6
+}
+.objetivo {
+  color: var(--gris-texto);
+  text-align: center;
+  padding: 10px 50px;
+  width: 80%;
+  border-radius: 30px;
+  transition: transform 0.3s ease;
+  margin-bottom: 40px;
+  margin-top: 20px;
+}
+
+.objetivo h2{
+  font-size: 2.8rem;
+  margin-bottom: 15px;
+  font-weight: 800;
+  color: var(--azul-principal);
+  letter-spacing: 1px;
+}
+.objetivo p {
+  font-size: 0.5cm;
+  opacity: 0.9;  
+  line-height: 1.6
+}
+
+.menu-toggle {
+  display: none;
+  font-size: 2rem;
+  background: none;
+  border: none;
+  color: var(--azul-principal);
+  cursor: pointer;
+  z-index: 1000;
+}
+
+@media screen and (max-width: 768px) {
+  .menu-toggle {
+    display: block;
+    position: absolute;
+    top: 20px;
+    right: 30px;
+  }
+
+  .nav-box {
+    position: absolute;
+    top: 80px;
+    right: 0;
+    background-color: var(--rosa-principal);
+    width: 100%;
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px 0;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+  }
+
+  .nav-box.active {
+    display: flex;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .nav-links li {
+    margin: 0;
+  }
+}
+
+</style>
+<header class="petagon-header">
+  <div class="header-container">
+    <div class="logo-box">
+      <img src="Isotipo PETagon.png" alt="Logo PETagon" class="logo-img">
+      <img src="logo texto.png" alt="Nombre PETagon" class="logo-nombre">
+    </div>
+
+    <button class="menu-toggle" aria-label="Abrir menú">
+  ☰
+</button>
+
+
+     <nav class="nav-box">
+      <ul class="nav-links">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="equipo.html"class="active">Equipo</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li><a href="App.html">App</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+  <section class="intro">
+    <div class="equipo cont">
+        <h2 class="wdxl-lubrifont-tc-regular">¿Quiénes somos?</h2>    
+        <div class="equipo texto">
+         <img src="familia pentagon.jpeg"alt="PETAGON">
+
+        <p>Somos PENTAGON un equipo de jóvenes estudiantes de nuestra la escuela E.S.E.T.P. 
+          N°724 "Presidente Arturo Umberto Illia", de Chubut, Argentina.</p>
+  </section>
+
+<section class="Integrantes">
+  <h2 class="wdxl-lubrifont-tc-regular">Integrantes</h2>   
+  <ul class="lista-integrantes">
+    <li class="integrante-card">
+      <img src="Joac.png" alt="Joaquín Shugt">
+      <h3>Joaquín Shugt</h3>
+      <p>Implementador</p>
+      <p> y Monitor Evaluador</p>
+    </li>
+    <li class="integrante-card">
+      <img src="martu.png" alt="Martina Saavedra">
+      <h3>Martina Saavedra</h3>
+      <p>Coecionadora</p>
+      <p>y Finalizadora</p>
+    </li>
+
+    <li class="integrante-card">
+      <img src="pascual.png" alt="Iván Pascualich">
+      <h3>Iván Pascualich</h3>
+      <p>Sub-Líder</p>
+      <p>y Cerebro</p>
+    </li>
+
+    <li class="integrante-card">
+      <img src="jaz.png" alt="Jazmín Rodríguez">
+      <h3>Jazmín Rodríguez</h3>
+      <p>Líder</p>
+      <p>e Impulsora</p>
+    </li>
+
+    <li class="integrante-card">
+      <img src="mai.png" alt="Maia Hernández">
+      <h3>Maia Hernández</h3>
+      <p>Finalizadora</p>
+      <p>y Monitor Evaluador</p>
+    </li>
+  </ul>
+</section>
+
+    <section class="proyecto">
+  <h2 class="wdxl-lubrifont-tc-regular">¿Por qué creamos este proyecto?</h2> 
+    <p>PETagon nació como respuesta a una inquietud: ¿cómo podemos contribuir al planeta de una manera positiva?</p>
+    <p>En búsqueda de un objetivo a cumplir, nos encontramos con la ODS N°12 de "Producción y consumo Responsable". Trabajando en base a esa ODS, vimos en el plástico una oportunidad de crear, enseñar y reciclar. Así surgió la idea de una máquina que convierta botellas PET en filamento para impresión 3D, uniendo sustentabilidad con innovación.</p>
+  </section>
+
+    <section class="objetivo">
+  <h2 class="wdxl-lubrifont-tc-regular">Objetivo</h2>
+    <p>Nuestro objetivo es democratizar el acceso a la fabricación digital en las escuelas técnicas e intituciones, fomentar 
+      el reciclaje consciente y empoderar a otras personas para que creen sus propios 
+      objetos útiles, artísticos o funcionales.</p>
+    <p>Porque con pequeñas acciones se pueden hacer grandes cambios.</p>
+  </section>
+
+<footer class="footer-petagon">
+  <div class="footer-bottom">
+    <h2 class="wdxl-lubrifont-tc-regular">Gracias por el interés :3</h2>
+  </div>
+
+  <div class="footer-grid">
+    <div class="footer-col">
+      <div class="titulo-con-icono">
+        <img src="ubicación.png" alt="Ubicación" class="titulo-icono">
+        <h3>Dirección</h3>
+      </div>
+      <p>David Lloyd Jones</p>
+      <p>Trelew, Chubut - ARG</p>
+    </div>
+
+    <div class="footer-col">
+      <div class="titulo-con-icono">
+        <img src="call.png" alt="Teléfono" class="titulo-icono">
+        <h3>Atención al cliente</h3>
+      </div>
+      <p>Email: Pentagon.724.6@gmail.com</p>
+    </div>
+
+    <div class="footer-col">
+      <div class="titulo-con-icono">
+        <img src="pizarrón.png" alt="Libro de quejas" class="titulo-icono">
+        <h3>Libro de quejas</h3>
+      </div>
+      <a href="https://padlet.com/pentagon7246/d-janos-tu-opini-n-o-recomendaci-n-j0sm9pd0820cmkey" target="_blank">Acceder al pizarrón</a>
+    </div>
+
+    <div class="footer-col">
+      <div class="titulo-con-icono">
+        <h3>¡Seguinos!</h3>
+      </div>
+      <div class="redes-sociales">
+        <a href="https://www.instagram.com/petagon.ok?igsh=OWxxcmcyYTMwcmE5" target="_blank">
+          <img src="instagram.png" alt="Instagram" class="social-icon">
+        </a>
+        <a href="https://www.facebook.com/share/17PgcAW1Rc/" target="_blank">
+          <img src="facebook.png" alt="Facebook" class="social-icon">
+        </a>
+        <a href="https://www.tiktok.com/@petagon.ok?_r=1&_t=ZM-91EprwsXFKW" target="_blank">
+          <img src="tik-tok.png" alt="TikTok" class="social-icon">
+        </a>
+      </div>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

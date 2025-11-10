@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PETagon</title>
+  <link rel="stylesheet" href="PETagod deco.css">
+</head>
+
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    const toggle = document.querySelector('.menu-toggle');
+    const nav = document.querySelector('.nav-box');
+
+    toggle.addEventListener('click', () => {
+      nav.classList.toggle('active');
+    });
+  });
+</script>
+
+
+<style>
+    .descarga-app {
+  background-color: var(--rosa-principal);
+  color: var(--blanco);
+  padding: 60px 30px;
+  text-align: center;
+  font-family: "WDXL Lubrifont TC", sans-serif;
+}
+
+.descarga-app h1 {
+  font-size: 2.8rem;
+  margin-bottom: 20px;
+}
+
+.descarga-app p {
+  font-size: 1.3rem;
+  margin-bottom: 40px;
+}
+
+.btn-descarga {
+  background-color: var(--blanco);
+  color: var(--rosa-principal);
+  padding: 16px 36px;
+  border-radius: 50px;
+  font-weight: 600;
+  font-size: 1.2rem;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  display: inline-block;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.1);
+}
+
+.btn-descarga:hover {
+  background-color: var(--azul-claro);
+  color: var(--blanco);
+  transform: scale(1.05);
+}
+
+.menu-toggle {
+  display: none;
+  font-size: 2rem;
+  background: none;
+  border: none;
+  color: var(--blanco);
+  cursor: pointer;
+  z-index: 1000;
+}
+
+@media screen and (max-width: 768px) {
+  .menu-toggle {
+    display: block;
+    position: absolute;
+    top: 20px;
+    right: 30px;
+  }
+
+  .nav-box {
+    position: absolute;
+    top: 80px;
+    right: 0;
+    background-color: var(--rosa-principal);
+    width: 100%;
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px 0;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+  }
+
+  .nav-box.active {
+    display: flex;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .nav-links li {
+    margin: 0;
+  }
+}
+
+</style>
+<body>
+
+  <header class="petagon-header">
+  <div class="header-container">
+    <div class="logo-box">
+      <img src="Isotipo PETagon.png" alt="Logo PETagon" class="logo-img">
+      <img src="logo texto.png" alt="Nombre PETagon" class="logo-nombre">
+    </div>
+
+<button class="menu-toggle" aria-label="Abrir menú">
+  ☰
+</button>
+
+     <nav class="nav-box">
+      <ul class="nav-links">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="equipo.html">Equipo</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li><a href="App.html"class="active">App</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+ <section class="descarga-app">
+    <h1 class="wdxl-lubrifont-tc-regular">Descargá la aplicación de la máquina</h1>
+    <p>Controlá, monitoreá y conectate con tu extrusora PETagon desde tu celular.</p>
+
+    <a href="https://www.figma.com/proto/ckMh1evfD8BgDJJRnx915J/App-PETagon?node-id=19-923&p=f&t=InLeCtLdK6kcv2zV-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=19%3A923" class="btn-descarga" download>
+        Descargá nuestra aplicación
+    </a>
+  </section>
